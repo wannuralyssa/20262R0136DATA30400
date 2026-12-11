@@ -1,0 +1,8 @@
+project_release/*.json
+artifacts/
+submissions/*.csv
+!submissions/2024320353_final.csv
+*_executed.ipynb
+.ipynb_checkpoints/
+__pycache__/
+hf/

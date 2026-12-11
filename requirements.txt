@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+torch
+sentence-transformers>=3.0
+transformers
+datasets
+accelerate
+lightgbm
+jupyter
+nbconvert
