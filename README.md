@@ -28,6 +28,6 @@ Fine-tuned model (optional, to skip training): <GOOGLE DRIVE LINK if you upload 
 No external LLM API calls were made; no review text was sent to any external service.
 
 ## Files
-- `final_project.ipynb` — the whole pipeline (cells 1–13)
+- `2024320353_final.ipynb` — the whole pipeline (cells 1–13)
 - `run_all.sh` — executes the notebook end-to-end
 - `requirements.txt`

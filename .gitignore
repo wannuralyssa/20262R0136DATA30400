@@ -6,3 +6,11 @@ submissions/*.csv
 .ipynb_checkpoints/
 __pycache__/
 hf/
+project_release/*.json
+artifacts/
+*.bak
+.ipynb_checkpoints/
+project_release/*.json
+artifacts/
+*.bak
+.ipynb_checkpoints/
