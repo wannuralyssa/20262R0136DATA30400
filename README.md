@@ -13,7 +13,7 @@ Given five reviews of one product, rank 10 products from a 50,000-product catalo
    It is trained on 4,000 held-out training instances that the bi-encoder never saw.
 
 ## Reproduce
-Hardware used: AWS SageMaker AI, ml.g6.2xlarge (1x NVIDIA L4 24GB, 8 vCPU, 32 GiB RAM), kernel conda_pytorch. Total runtime ≈ <FILL IN>.
+Hardware used: AWS SageMaker AI, ml.g6.2xlarge (1x NVIDIA L4 24GB, 8 vCPU, 32 GiB RAM), kernel conda_pytorch. Total runtime ≈ 45 min (fine-tuning ≈ 21 min).
 ```bash
 git clone https://github.com/wannuralyssa/20262R0136DATA30400.git
 cd 20262R0136DATA30400
