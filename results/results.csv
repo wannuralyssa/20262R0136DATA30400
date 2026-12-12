@@ -1,0 +1,8 @@
+method,val Recall@10,Kaggle public Recall@10
+BM25,0.4368,
+BM25 + exclude train items,0.5100,
+"Dense zero-shot (E5, concat 5 reviews)",0.5150,
+"Dense zero-shot (E5, mean of 5 review vectors)",0.4445,
+"RRF(BM25, dense zero-shot)",0.5198,
+Dense fine-tuned (E5 + CachedMNRL),0.6435,
+"LTR re-ranker (LambdaRank, 5-fold CV)",0.6913,0.71094
